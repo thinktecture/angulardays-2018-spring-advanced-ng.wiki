@@ -2,7 +2,7 @@ We want to reduce nesting and decisions of the kind `switch` or `#IFDEF` in our 
 
 - [x] The author already added the services for mobile and desktop environments (their calling signature is the same).
 - [x] Create an abstract base class and modify the concrete services to extend this base class. Refer to the [TypeScript class documentation](http://www.typescriptlang.org/docs/handbook/classes.html#inheritance) if necessary.
-- [x] Now add the base class to the app module’s providers in `app.module.ts`. Use a factory to decide which concrete service should be instantiated. If the Angular app is executed within a Cordova container, a `cordova` property will exist on the global window object. In this case, use the mobile camera service. Otherwise, create a new instance of the desktop service. Refer to the [Angular Dependency Injection documentation](https://angular.io/guide/dependency-injection#factory-providers) if necessary.
+- [x] Now add the base class to the app module’s providers in `app.module.ts`. Use a factory to decide which concrete service should be instantiated. If the Angular app is executed within a Cordova container, a `cordova` property will exist on the global `window` object. In this case, use the mobile camera service. Otherwise, create a new instance of the desktop service. Refer to the [Angular Dependency Injection documentation](https://angular.io/guide/dependency-injection#factory-providers) if necessary.
 - [x] Finally, use the abstract camera service in the picture component by defining a parameter with the abstract type in the constructor. Then, implement the `takePhoto` method to update the image source after the photo was taken.
 
 <details>
