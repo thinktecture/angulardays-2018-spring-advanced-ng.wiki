@@ -1,3 +1,14 @@
+# 1. Update repository
+
+On your command line, perform the following steps:
+
+```bash
+$ git reset --hard
+$ git pull
+```
+
+# 2. Lab
+
 The speaker was so kind and introduced routing and a new component for you. Make sure to check out the app.routes.ts file. This component will show details to a Star Wars character based on its ID of the [Star Wars API](https://swapi.co/). The route for this new component is parameterized. The `ActivatedRoute` injected in the `StarwarsComponent`’s constructor will give you the ability to update the component based on a change of the route parameter, without re-instantiating it.
 
 - [x] Subscribe to parameter changes of the `id` parameter. Refer to the [Angular Router tutorial](https://angular.io/tutorial/toh-pt5#routable-herodetailcomponent) if necessary.
