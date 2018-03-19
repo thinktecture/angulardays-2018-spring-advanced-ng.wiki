@@ -1,3 +1,14 @@
+# 1. Update repository
+
+On your command line, perform the following steps:
+
+```bash
+$ git reset --hard
+$ git pull
+```
+
+# 2. Lab
+
 The speaker added a new module called `LazyModule`. Introduce lazy loading by adding a new route for the lazy-loaded module and loading its children. Refer to the [Angular Router documentation](https://angular.io/guide/router#lazy-loading-route-configuration) if necessary.
 
 <details>
