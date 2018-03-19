@@ -1,3 +1,14 @@
+# 1. Update repository
+
+On your command line, perform the following steps:
+
+```bash
+$ git reset --hard
+$ git pull
+```
+
+# 2. Lab
+
 We want to reduce nesting and decisions of the kind `switch` or `#IFDEF` in our code by making the decision once and injecting a concrete class based on the environment. In this example, we want to inject a camera service depending on if the device is a mobile device (i.e. running inside a Cordova app container) or not.
 
 - [x] The author already added the services for mobile and desktop environments (their calling signature is the same).
